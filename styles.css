@@ -1,0 +1,269 @@
+:root {
+      --bg: #05060a;
+        --bg-alt: #0b0d12;
+          --fg: #f5f7ff;
+            --muted: #a3a7c2;
+              --accent: #4f7bff;
+                --accent-soft: rgba(79, 123, 255, 0.15);
+                  --border: #1b1e27;
+                    --card-bg: #0f1118;
+                      --danger: #ff4f6a;
+                      }
+
+                      * {
+                        box-sizing: border-box;
+                        }
+
+                        body {
+                          margin: 0;
+                            font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+                              background: radial-gradient(circle at top, #151827 0, #05060a 55%);
+                                color: var(--fg);
+                                }
+
+                                /* Nav */
+
+                                .nav {
+                                  position: sticky;
+                                    top: 0;
+                                      z-index: 10;
+                                        background: rgba(5, 6, 10, 0.9);
+                                          backdrop-filter: blur(12px);
+                                            border-bottom: 1px solid var(--border);
+                                            }
+
+                                            .nav-inner {
+                                              max-width: 1080px;
+                                                margin: 0 auto;
+                                                  padding: 0.75rem 1.5rem;
+                                                    display: flex;
+                                                      align-items: center;
+                                                        justify-content: space-between;
+                                                        }
+
+                                                        .logo {
+                                                          font-weight: 700;
+                                                            letter-spacing: 0.06em;
+                                                              text-transform: uppercase;
+                                                                font-size: 0.9rem;
+                                                                }
+
+                                                                .nav a {
+                                                                  color: var(--muted);
+                                                                    text-decoration: none;
+                                                                      margin-left: 1rem;
+                                                                        font-size: 0.9rem;
+                                                                        }
+
+                                                                        .nav a:hover {
+                                                                          color: var(--fg);
+                                                                          }
+
+                                                                          /* Layout */
+
+                                                                          main {
+                                                                            max-width: 1080px;
+                                                                              margin: 0 auto;
+                                                                                padding: 2rem 1.5rem 4rem;
+                                                                                }
+
+                                                                                /* Hero */
+
+                                                                                .hero {
+                                                                                  padding: 3rem 0 2rem;
+                                                                                  }
+
+                                                                                  .hero-content {
+                                                                                    max-width: 720px;
+                                                                                    }
+
+                                                                                    .hero h1 {
+                                                                                      font-size: 2.4rem;
+                                                                                        line-height: 1.1;
+                                                                                          margin-bottom: 1rem;
+                                                                                          }
+
+                                                                                          .hero p {
+                                                                                            color: var(--muted);
+                                                                                              line-height: 1.5;
+                                                                                              }
+
+                                                                                              .hero-actions {
+                                                                                                margin: 1.5rem 0 0.75rem;
+                                                                                                  display: flex;
+                                                                                                    flex-wrap: wrap;
+                                                                                                      gap: 0.75rem;
+                                                                                                      }
+
+                                                                                                      .btn {
+                                                                                                        display: inline-flex;
+                                                                                                          align-items: center;
+                                                                                                            justify-content: center;
+                                                                                                              padding: 0.7rem 1.4rem;
+                                                                                                                border-radius: 999px;
+                                                                                                                  font-size: 0.95rem;
+                                                                                                                    text-decoration: none;
+                                                                                                                      cursor: pointer;
+                                                                                                                      }
+
+                                                                                                                      .btn.primary {
+                                                                                                                        background: var(--accent);
+                                                                                                                          color: #fff;
+                                                                                                                          }
+
+                                                                                                                          .btn.secondary {
+                                                                                                                            border: 1px solid var(--border);
+                                                                                                                              color: var(--fg);
+                                                                                                                                background: rgba(15, 17, 24, 0.9);
+                                                                                                                                }
+
+                                                                                                                                .hero-note {
+                                                                                                                                  margin-top: 0.75rem;
+                                                                                                                                    font-size: 0.9rem;
+                                                                                                                                    }
+
+                                                                                                                                    /* Sections */
+
+                                                                                                                                    .section {
+                                                                                                                                      margin-top: 3rem;
+                                                                                                                                      }
+
+                                                                                                                                      .section h2 {
+                                                                                                                                        font-size: 1.6rem;
+                                                                                                                                          margin-bottom: 0.75rem;
+                                                                                                                                          }
+
+                                                                                                                                          .section-subtitle {
+                                                                                                                                            color: var(--muted);
+                                                                                                                                              margin-bottom: 1.5rem;
+                                                                                                                                              }
+
+                                                                                                                                              /* Grid & cards */
+
+                                                                                                                                              .grid {
+                                                                                                                                                display: grid;
+                                                                                                                                                  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+                                                                                                                                                    gap: 1rem;
+                                                                                                                                                      margin-top: 1rem;
+                                                                                                                                                      }
+
+                                                                                                                                                      .card {
+                                                                                                                                                        background: var(--card-bg);
+                                                                                                                                                          border-radius: 0.75rem;
+                                                                                                                                                            border: 1px solid var(--border);
+                                                                                                                                                              padding: 1rem;
+                                                                                                                                                              }
+
+                                                                                                                                                              .card h3 {
+                                                                                                                                                                margin-top: 0;
+                                                                                                                                                                  font-size: 1.1rem;
+                                                                                                                                                                  }
+
+                                                                                                                                                                  .card p {
+                                                                                                                                                                    color: var(--muted);
+                                                                                                                                                                      font-size: 0.95rem;
+                                                                                                                                                                      }
+
+                                                                                                                                                                      /* Pricing */
+
+                                                                                                                                                                      .pricing {
+                                                                                                                                                                        margin-top: 3.5rem;
+                                                                                                                                                                        }
+
+                                                                                                                                                                        .pricing-card {
+                                                                                                                                                                          background: var(--card-bg);
+                                                                                                                                                                            border-radius: 0.9rem;
+                                                                                                                                                                              border: 1px solid var(--border);
+                                                                                                                                                                                padding: 1.5rem;
+                                                                                                                                                                                  max-width: 640px;
+                                                                                                                                                                                  }
+
+                                                                                                                                                                                  .pricing-card h3 {
+                                                                                                                                                                                    margin-top: 0;
+                                                                                                                                                                                    }
+
+                                                                                                                                                                                    .price {
+                                                                                                                                                                                      font-size: 1.8rem;
+                                                                                                                                                                                        margin: 0.25rem 0 1rem;
+                                                                                                                                                                                        }
+
+                                                                                                                                                                                        .pricing-card ul {
+                                                                                                                                                                                          list-style: none;
+                                                                                                                                                                                            padding-left: 0;
+                                                                                                                                                                                              margin: 0 0 1rem;
+                                                                                                                                                                                              }
+
+                                                                                                                                                                                              .pricing-card li::before {
+                                                                                                                                                                                                content: "• ";
+                                                                                                                                                                                                  color: var(--accent);
+                                                                                                                                                                                                  }
+
+                                                                                                                                                                                                  .pricing-card li {
+                                                                                                                                                                                                    color: var(--muted);
+                                                                                                                                                                                                      margin-bottom: 0.25rem;
+                                                                                                                                                                                                      }
+
+                                                                                                                                                                                                      .after-payment {
+                                                                                                                                                                                                        margin-top: 0.75rem;
+                                                                                                                                                                                                          font-weight: 500;
+                                                                                                                                                                                                          }
+
+                                                                                                                                                                                                          /* Steps */
+
+                                                                                                                                                                                                          .steps {
+                                                                                                                                                                                                            list-style: decimal;
+                                                                                                                                                                                                              padding-left: 1.25rem;
+                                                                                                                                                                                                              }
+
+                                                                                                                                                                                                              .steps li {
+                                                                                                                                                                                                                margin-bottom: 0.5rem;
+                                                                                                                                                                                                                  color: var(--muted);
+                                                                                                                                                                                                                  }
+
+                                                                                                                                                                                                                  .steps code {
+                                                                                                                                                                                                                    display: inline-block;
+                                                                                                                                                                                                                      margin-top: 0.15rem;
+                                                                                                                                                                                                                        background: #11131b;
+                                                                                                                                                                                                                          padding: 0.15rem 0.4rem;
+                                                                                                                                                                                                                            border-radius: 0.3rem;
+                                                                                                                                                                                                                              font-size: 0.85rem;
+                                                                                                                                                                                                                              }
+
+                                                                                                                                                                                                                              /* Pre */
+
+                                                                                                                                                                                                                              pre {
+                                                                                                                                                                                                                                background: #11131b;
+                                                                                                                                                                                                                                  border-radius: 0.5rem;
+                                                                                                                                                                                                                                    padding: 0.6rem 0.8rem;
+                                                                                                                                                                                                                                      font-size: 0.85rem;
+                                                                                                                                                                                                                                        overflow-x: auto;
+                                                                                                                                                                                                                                        }
+
+                                                                                                                                                                                                                                        /* Footer */
+
+                                                                                                                                                                                                                                        .footer {
+                                                                                                                                                                                                                                          border-top: 1px solid var(--border);
+                                                                                                                                                                                                                                            padding: 1rem 1.5rem;
+                                                                                                                                                                                                                                              text-align: center;
+                                                                                                                                                                                                                                                font-size: 0.85rem;
+                                                                                                                                                                                                                                                  color: var(--muted);
+                                                                                                                                                                                                                                                  }
+
+                                                                                                                                                                                                                                                  /* Responsive */
+
+                                                                                                                                                                                                                                                  @media (max-width: 640px) {
+                                                                                                                                                                                                                                                    .hero h1 {
+                                                                                                                                                                                                                                                        font-size: 2rem;
+                                                                                                                                                                                                                                                          }
+
+                                                                                                                                                                                                                                                            .nav-inner {
+                                                                                                                                                                                                                                                                flex-direction: column;
+                                                                                                                                                                                                                                                                    align-items: flex-start;
+                                                                                                                                                                                                                                                                        gap: 0.5rem;
+                                                                                                                                                                                                                                                                          }
+
+                                                                                                                                                                                                                                                                            .nav a {
+                                                                                                                                                                                                                                                                                margin-left: 0;
+                                                                                                                                                                                                                                                                                    margin-right: 0.75rem;
+                                                                                                                                                                                                                                                                                      }
+                                                                                                                                                                                                                                                                                      }
